@@ -1,0 +1,18 @@
+liczba = 2
+znalezione = 0
+
+while znalezione < 10:
+    dzielnik = 2
+    czy_pierwsza = True
+    while dzielnik < liczba:
+        if liczba % dzielnik == 0:
+            czy_pierwsza = False
+            break
+        dzielnik += 1
+    if czy_pierwsza:
+        if znalezione == 9:
+            print(liczba)
+        else:
+            print(liczba, end=",")
+        znalezione += 1
+    liczba += 1
